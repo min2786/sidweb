@@ -1,11 +1,11 @@
 {
-  "version": "0.4.2",
-  "notes": "SID Studio v0.4.2",
-  "pub_date": "2026-12-15T06:30:12Z",
+  "version": "0.5.0",
+  "notes": "SID Studio v0.5.0",
+  "pub_date": "2026-12-15T07:03:13Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/min2786/sidweb/releases/download/sidstudio-v0.4.2/SID-Studio_0.4.2_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek5ReWJpSlA0d29oY1BNZFZRWFVWd3ViaTQ3RnA0NFZUc0MrVmprUDVBZXlvd2FDV25TblFSbEtRNVRXV0hVYk53bFBHeThrVWROSEtwUnBFZnZ6dENheWpLMmJUbGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE2MjAxCWZpbGU6U0lEIFN0dWRpb18wLjQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjIKQWRvMUJOUzN3NG04ZWxEdGFXTmRSUU5EaUMzaUxKRVNsaEJzQlBFeWMxUERueFg1NG4wUXNFd0sxb0YybzRacWpyWUV5OE9FaytYNGU2NFBENFlDQlE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUek5ReWJpSlA0d2pHRjA0MWxDNkZpbXFudFJZbjZIamo0U0NkL2tmSFE5OFRLb0pGbm04M0UxYlRoQzl6Ni9xMWEwWUJGSVJpMG9Rd2ViSTBrT0dhM0U0K245RkxQb3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE4MTgxCWZpbGU6U0lEIFN0dWRpb18wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKeVFSZm0xOWh4enovQmNXaXZVcVRTNWlQcmNIT1ZwbEdoTG8xR25PMTFacDJZMk93ZG1nV1IxN1JGWXlGVFF0V2dhN3U3NmhZWWhIcVdxSjVHanNsQ3c9PQo=",
+      "url": "https://github.com/min2786/sidweb/releases/download/sidstudio-v0.5.0/SID-Studio_0.5.0_x64-setup.exe"
     }
   }
 }
